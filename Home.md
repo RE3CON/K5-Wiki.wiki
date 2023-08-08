@@ -12,7 +12,6 @@
 * [fagci - qs-uvk5-firmware-modder](https://github.com/fagci/qs-uvk5-firmware-modder)
 * [piotr022 - UV_K5_playground - first attempts to prepare build and debug environment](https://github.com/piotr022/UV_K5_playground)
 * [agocsdaniel - opensheng](https://github.com/agocsdaniel/opensheng)
-<Br>
 * [UVMOD RX-TX Online Firmware Patcher](https://re3con.github.io/uvmod/) *feature work*
 * [UVMOD EU limits to RX patches only by whosmatt(https://github.com/whosmatt/uvmod)
 * [中文版 Open Chinese Version (maintained independently)](https://uvmod.xanyi.eu.org/)
